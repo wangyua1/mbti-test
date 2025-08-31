@@ -1,0 +1,16 @@
+{
+  "name": "PersonaTest - MBTI性格测试",
+  "short_name": "PersonaTest",
+  "description": "专业的十六型人格测试平台",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3b82f6",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}

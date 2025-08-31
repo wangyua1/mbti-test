@@ -1,0 +1,331 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "totalQuestions": 20,
+    "estimatedTime": "5分钟",
+    "source": "open-psychometrics",
+    "license": "Public Domain"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "text": "在聚会中，你更倾向于...",
+      "options": [
+        {
+          "text": "主动与陌生人交谈",
+          "dimension": "E",
+          "weight": 2
+        },
+        {
+          "text": "与几个熟悉的朋友深入交谈",
+          "dimension": "I",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "你更喜欢哪种工作环境？",
+      "options": [
+        {
+          "text": "开放式办公室，可以随时与同事交流",
+          "dimension": "E",
+          "weight": 2
+        },
+        {
+          "text": "安静的独立办公室，可以专注工作",
+          "dimension": "I",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "在做决定时，你更依赖...",
+      "options": [
+        {
+          "text": "具体的事实和经验",
+          "dimension": "S",
+          "weight": 2
+        },
+        {
+          "text": "直觉和可能性",
+          "dimension": "N",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "你更关注...",
+      "options": [
+        {
+          "text": "现实和实用性",
+          "dimension": "S",
+          "weight": 2
+        },
+        {
+          "text": "理论和概念",
+          "dimension": "N",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "当朋友遇到问题时，你倾向于...",
+      "options": [
+        {
+          "text": "分析问题并提供逻辑性的建议",
+          "dimension": "T",
+          "weight": 2
+        },
+        {
+          "text": "倾听并给予情感上的支持",
+          "dimension": "F",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "在做重要决定时，你更重视...",
+      "options": [
+        {
+          "text": "客观的标准和逻辑",
+          "dimension": "T",
+          "weight": 2
+        },
+        {
+          "text": "对人的影响和价值观",
+          "dimension": "F",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "你更喜欢...",
+      "options": [
+        {
+          "text": "制定详细的计划并严格执行",
+          "dimension": "J",
+          "weight": 2
+        },
+        {
+          "text": "保持灵活性，根据情况调整",
+          "dimension": "P",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "对于截止日期，你通常...",
+      "options": [
+        {
+          "text": "提前完成任务",
+          "dimension": "J",
+          "weight": 2
+        },
+        {
+          "text": "在最后期限前完成",
+          "dimension": "P",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "休息时，你更愿意...",
+      "options": [
+        {
+          "text": "和朋友一起活动",
+          "dimension": "E",
+          "weight": 2
+        },
+        {
+          "text": "独自放松或做自己的事",
+          "dimension": "I",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "学习新知识时，你更倾向于...",
+      "options": [
+        {
+          "text": "通过实践和具体例子",
+          "dimension": "S",
+          "weight": 2
+        },
+        {
+          "text": "理解概念和整体框架",
+          "dimension": "N",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "面对冲突时，你更可能...",
+      "options": [
+        {
+          "text": "直接解决问题，注重效率",
+          "dimension": "T",
+          "weight": 2
+        },
+        {
+          "text": "考虑所有人的感受，寻求和谐",
+          "dimension": "F",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "对于变化，你...",
+      "options": [
+        {
+          "text": "喜欢稳定，需要时间适应变化",
+          "dimension": "J",
+          "weight": 2
+        },
+        {
+          "text": "享受变化带来的新鲜感",
+          "dimension": "P",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "在团队中，你更可能...",
+      "options": [
+        {
+          "text": "成为积极的发言者和组织者",
+          "dimension": "E",
+          "weight": 2
+        },
+        {
+          "text": "深思熟虑后提供有价值的见解",
+          "dimension": "I",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "你更信任...",
+      "options": [
+        {
+          "text": "经过验证的方法和经验",
+          "dimension": "S",
+          "weight": 2
+        },
+        {
+          "text": "新的想法和创新途径",
+          "dimension": "N",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "批评别人时，你更倾向于...",
+      "options": [
+        {
+          "text": "直接指出问题和改进方向",
+          "dimension": "T",
+          "weight": 2
+        },
+        {
+          "text": "委婉地表达，避免伤害感情",
+          "dimension": "F",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "对于日常事务，你倾向于...",
+      "options": [
+        {
+          "text": "按照既定的时间表进行",
+          "dimension": "J",
+          "weight": 2
+        },
+        {
+          "text": "根据当下的心情和情况决定",
+          "dimension": "P",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "在陌生环境中，你通常...",
+      "options": [
+        {
+          "text": "主动探索并与他人互动",
+          "dimension": "E",
+          "weight": 2
+        },
+        {
+          "text": "先观察环境再决定如何行动",
+          "dimension": "I",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "解决问题时，你更重视...",
+      "options": [
+        {
+          "text": "现有的资源和条件",
+          "dimension": "S",
+          "weight": 2
+        },
+        {
+          "text": "未来的机遇和可能性",
+          "dimension": "N",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "做决定时，哪个因素更重要？",
+      "options": [
+        {
+          "text": "逻辑分析和客观标准",
+          "dimension": "T",
+          "weight": 2
+        },
+        {
+          "text": "个人价值观和他人感受",
+          "dimension": "F",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "你更喜欢哪种生活方式？",
+      "options": [
+        {
+          "text": "有序、可预测的生活",
+          "dimension": "J",
+          "weight": 2
+        },
+        {
+          "text": "灵活、充满变化的生活",
+          "dimension": "P",
+          "weight": 2
+        }
+      ]
+    }
+  ]
+}
